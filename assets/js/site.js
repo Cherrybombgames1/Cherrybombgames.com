@@ -289,7 +289,7 @@
     }
     function lose() {
       end();
-      show("Eliminated.", "The sand ran out and you're still in the sewer. That's how most first rounds go.", false);
+      show("Eliminated.", "Caught red-pawed. The sand ran out and you're still in the kitchen. That's how most first rounds go.", false);
     }
     function show(title, text, won) {
       overlay.querySelector("h3").textContent = title;
