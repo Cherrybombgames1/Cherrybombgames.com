@@ -21,7 +21,7 @@ window.CBG_CONFIG = {
 
   // Public links
   instagram: "https://www.instagram.com/cherrybombgames/",
-  contactEmail: "hello@cherrybombgames.com", // TODO Walker: change to an inbox you actually check
+  contactEmail: "walker@gamesbycherrybomb.com",
 
   // Target retail price, shown in the FAQ.
   msrp: "$24.99"
