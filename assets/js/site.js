@@ -113,6 +113,12 @@
   });
   document.querySelectorAll("[data-price]").forEach(function (s) { s.textContent = "$" + (C.reservePrice || 1); });
   document.querySelectorAll("[data-ig]").forEach(function (a) { a.href = C.instagram; });
+  [["kickstarterUrl", "data-ks"], ["facebookUrl", "data-fb"]].forEach(function (p) {
+    var url = C[p[0]];
+    if (!url || !/^https:\/\//.test(url)) return;
+    document.querySelectorAll("[" + p[1] + "]").forEach(function (el) { el.hidden = false; });
+    document.querySelectorAll("[" + p[1] + "-link]").forEach(function (a) { a.href = url; });
+  });
   document.querySelectorAll("[data-contact]").forEach(function (a) { a.href = "mailto:" + C.contactEmail; a.textContent = a.textContent || C.contactEmail; });
   document.querySelectorAll("[data-msrp]").forEach(function (s) { s.textContent = C.msrp; });
   var yr = document.querySelector("[data-year]"); if (yr) yr.textContent = new Date().getFullYear();

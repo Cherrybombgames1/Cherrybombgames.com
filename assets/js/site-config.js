@@ -21,6 +21,9 @@ window.CBG_CONFIG = {
 
   // Public links
   instagram: "https://www.instagram.com/cherrybombgames/",
+  // Paste these when they exist; the "Follow on Kickstarter" / "Join on Facebook" buttons appear by themselves.
+  kickstarterUrl: "",   // Kickstarter pre-launch page link (after Kickstarter approves the project)
+  facebookUrl: "",      // Facebook page or group link
   contactEmail: "walker@gamesbycherrybomb.com",
 
   // Target retail price, shown in the FAQ.
