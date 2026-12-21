@@ -10,7 +10,7 @@ window.CBG_CONFIG = {
   // Stripe Payment Link for the $1 VIP reservation (LIVE mode).
   // Stripe -> Payment Links -> + New -> copy the link, e.g. "https://buy.stripe.com/abc123"
   // Leave "" until it exists: the site shows "Reservations open soon" instead of a broken button.
-  stripeReserveLink: "",
+  stripeReserveLink: "https://buy.stripe.com/cNi9AL25Lgd98tq9Bm1kA00",
 
   // Price shown on the reservation buttons (must match the Stripe link).
   reservePrice: 1,
